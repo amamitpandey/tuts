@@ -375,3 +375,7 @@ Here is a simple breakdown of how the tree components and the 13 behaviors work 
 
 
 13. **Extend Trust:** Shift from risk-averse control to trusting others appropriately based on the situation. 
+
+### Filler words: Making your sentance weeker
+Just, honestly, may be, you know, basically
+- Flupps: a lots of word without meaning
