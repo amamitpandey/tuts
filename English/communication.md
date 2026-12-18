@@ -379,7 +379,9 @@ Here is a simple breakdown of how the tree components and the 13 behaviors work 
 ### Filler words: Making your sentance weeker
 Just, honestly, may be, you know, basically
 - Flupps: a lots of word without meaning
-
+  
+#### Replace some words:
+Sorry to intruppe you -> could you have 2 mins
 
 ### Story telling
 - Golden circle by Simon Sinek
@@ -407,4 +409,11 @@ Storytelling Arc: Hook → Engage → Call to Action
             ' .               . '
                 ' - . _ . - '
 ----------------------------------------------------------
+
+### Pixar story telling
+- everyday what's happening
+- but a day one suprise
+- because this happend
+- action to resolve it
+- now everthing is fine
 
